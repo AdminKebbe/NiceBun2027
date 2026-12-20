@@ -9,7 +9,7 @@
 <meta property="og:description" content="سنة حلوة — ست توجهات إبداعية لفيديو السنة الجديدة">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F1EFEA;--card:#E4E2DD;--paper:#F8F7F4;--ink:#23211F;--soft:#3A3733;--muted:#6B6862;--line:#D2CFC8;--red:#B3141C;--navy:#14324A;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
@@ -20,6 +20,15 @@ a{color:inherit}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 h1,h2,h3{line-height:1.25;margin:0}
 p{margin:0}
+
+/* language switch */
+html[lang=ar] .en, html[lang=en] .ar{display:none!important}
+html[lang=en] body{font-family:"Inter",system-ui,sans-serif;line-height:1.6}
+.lang{border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 14px/1 "Inter","IBM Plex Sans Arabic",sans-serif;padding:9px 14px;border-radius:10px;cursor:pointer;white-space:nowrap}
+.lang:hover{background:var(--ink);color:var(--bg)}
+html[dir=ltr] .hero .meta .tag{text-align:right}
+html[dir=ltr] .hero .sub small{text-align:left}
+html[dir=ltr] .stat .big{text-align:left}
 
 /* top bar */
 .top{position:sticky;top:0;z-index:10;background:rgba(241,239,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -117,21 +126,21 @@ section.dark{background:var(--ink);color:var(--bg);border-top:0}
 /* tables */
 .tw{overflow-x:auto;margin-top:30px;border-radius:12px;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
 table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--paper)}
-th{background:var(--ink);color:var(--bg);text-align:right;padding:13px 16px;font-weight:600;white-space:nowrap}
+th{background:var(--ink);color:var(--bg);text-align:start;padding:13px 16px;font-weight:600;white-space:nowrap}
 td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
-td+td,th+th{border-right:1px solid var(--line)}
-th+th{border-right-color:#3d3a36}
+td+td,th+th{border-inline-start:1px solid var(--line)}
+th+th{border-inline-start-color:#3d3a36}
 td.k{font-weight:700;white-space:nowrap;font-family:"Inter","IBM Plex Sans Arabic",sans-serif}
 td.os{color:var(--red);font-weight:700}
 .sb-tbl td:nth-child(2){min-width:240px}
 .sb-tbl td:nth-child(3){min-width:220px}
 .sb-tbl td:nth-child(4){min-width:170px}
 .cap{margin-top:14px;background:var(--ink);color:var(--bg);border-radius:12px;padding:15px 22px;display:flex;justify-content:space-between;gap:20px;align-items:center}
-.cap b{margin-left:8px}
+.cap b{margin-inline-end:8px}
 .cap .al{color:#A9A59E;font-family:"Inter",sans-serif;font-weight:600;white-space:nowrap;direction:ltr}
 
 /* compare */
-.cmp th:first-child,.cmp td:first-child{position:sticky;right:0;z-index:1}
+.cmp th:first-child,.cmp td:first-child{position:sticky;inset-inline-start:0;z-index:1}
 .cmp td:first-child{background:#EDEBE6;font-weight:700;white-space:nowrap}
 .cmp th:first-child{background:var(--ink)}
 .cmp td{min-width:150px}
@@ -183,18 +192,27 @@ td.os{color:var(--red);font-weight:700}
 <header class="top">
   <div class="wrap">
     <img src="img/nicebun.png" alt="Nice Bun">
-    <nav aria-label="أقسام العرض">
+    <nav class="ar" aria-label="أقسام العرض">
       <a href="#brief">عن البريف</a>
       <a href="#brand">فهم البراند</a>
       <a href="#d1">01</a><a href="#d2">02</a><a href="#d3">03</a><a href="#d4">04</a><a href="#d5">05</a><a href="#d6">06</a>
       <a href="#compare">المقارنة</a>
       <a href="#next">الخطوات الجاية</a>
     </nav>
-    <a class="btn" href="NiceBun2027.pdf" download>تحميل PDF</a>
+    <nav class="en" aria-label="Sections">
+      <a href="#en-brief">The brief</a>
+      <a href="#en-brand">The brand</a>
+      <a href="#en-d1">01</a><a href="#en-d2">02</a><a href="#en-d3">03</a><a href="#en-d4">04</a><a href="#en-d5">05</a><a href="#en-d6">06</a>
+      <a href="#en-compare">Compare</a>
+      <a href="#en-next">Next steps</a>
+    </nav>
+    <button class="lang" type="button" id="langBtn" aria-label="Switch language"><span class="ar">English</span><span class="en">عربي</span></button>
+    <a class="btn ar" href="NiceBun2027.pdf" download>تحميل PDF</a>
+    <a class="btn en" href="NiceBun2027.pdf" download>Download PDF</a>
   </div>
 </header>
 
-<main>
+<main class="ar" lang="ar" dir="rtl">
 
 <!-- HERO -->
 <section class="hero">
@@ -601,5 +619,415 @@ td.os{color:var(--red);font-weight:700}
 </section>
 
 </main>
+<main class="en" lang="en" dir="ltr">
+
+<section class="hero">
+  <div class="wrap" style="display:flex;flex-direction:column;flex:1;width:100%">
+    <div class="meta">
+      <img src="img/agency.png" alt="Athar Mahali">
+      <p class="tag"><b>NICE BUN</b>New Year Video | 2026 — 2027</p>
+    </div>
+    <img class="logo" src="img/nicebun.png" alt="Nice Bun">
+    <h1>New Year Video 2027</h1>
+    <p class="sub">Sana Helwa (“a sweet year”) — six creative directions for the video<small>Creative Directions for Nice Bun · Happy New Year</small></p>
+    <p class="by">Prepared and presented by Athar Mahali</p>
+    <div class="actions">
+      <a class="btn" href="#en-brief">Start</a>
+      <a class="btn ghost" href="NiceBun2027.pdf" download>Download the PDF</a>
+    </div>
+    <p class="y" aria-hidden="true">2027</p>
+  </div>
+</section>
+
+<section class="block" id="en-brief">
+  <div class="wrap">
+    <p class="kicker">The brief</p>
+    <h2 class="h2">About the brief</h2>
+    <div class="grid mt" style="grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)">
+      <div>
+        <p class="kicker">Goal</p>
+        <p style="font-size:22px;font-weight:600;line-height:1.5">A video to mark the start of 2027 that says goodbye to 2026 and celebrates with Nice Bun’s audience in the brand’s own spirit: friendly, light, and never too serious.</p>
+      </div>
+      <div class="card dk" style="text-align:center;display:flex;flex-direction:column;justify-content:center">
+        <p class="lbl">Spirit of the video</p>
+        <p style="font-size:34px;font-weight:700;color:var(--bg)">Sana Helwa</p>
+        <p>“A sweet year”</p>
+      </div>
+    </div>
+    <div class="grid g3 mt">
+      <a class="card dir-card" href="#en-d1"><p class="lbl"><b>Direction 01</b> — Recap</p><h3>What did we do in 2026?</h3><p>A fast, fun rundown of the year’s achievements, ending by opening the door to 2027.</p></a>
+      <a class="card dir-card" href="#en-d2"><p class="lbl"><b>Direction 02</b> — Surprise</p><h3>Sana Helwa Ya Jamil</h3><p>A cake and a singing team… then the voiceover flips it: this isn’t anyone’s birthday.</p></a>
+      <a class="card dir-card" href="#en-d3"><p class="lbl"><b>Direction 03</b> — Playful confession</p><h3>We failed…</h3><p>An “official” confession that we failed to make the most expensive burger in the Eastern Province.</p></a>
+      <a class="card dir-card" href="#en-d4"><p class="lbl"><b>Direction 04</b> — Prank</p><h3>Closing a branch in 2027?</h3><p>The lights go off in the shop and kitchen and the team gets ready to leave… then we reveal we’re closing up to celebrate the New Year.</p></a>
+      <a class="card dir-card" href="#en-d5"><p class="lbl"><b>Direction 05</b> — Award</p><h3>Best Burger in Khobar 2027</h3><p>A tongue-in-cheek announcement where we crown ourselves Khobar’s best burger of 2027, with a trophy that says so.</p></a>
+      <a class="card dir-card" href="#en-d6"><p class="lbl"><b>Direction 06</b> — Failed resolutions</p><h3>Every year’s goal: quit burgers</h3><p>Someone flips through old goal notebooks. Every year says “get healthy and quit burgers”… and every year Nice Bun wins.</p></a>
+    </div>
+    <p class="lead" style="font-size:16px;margin-top:22px">All six directions are preliminary. The aim of this presentation is to pick one and develop it into a final script and storyboard.</p>
+  </div>
+</section>
+
+<section class="dark divider" id="en-brand">
+  <p class="ghost">Nice Bun</p>
+  <div class="wrap">
+    <p class="n">01</p>
+    <h2>Understanding the brand</h2>
+    <p class="lead">Who is Nice Bun? What sets it apart? How does it speak?</p>
+  </div>
+</section>
+
+<section class="block" style="border-top:0">
+  <div class="wrap">
+    <h2 class="h2">Nice Bun at a glance</h2>
+    <p class="lead">A Saudi burger brand from Khobar that started in Al-Rakah and became one of the most talked-about burger names in the Eastern Province.</p>
+    <div class="grid g4 mt">
+      <div class="card stat"><p class="big">2024</p><p>The start: the Al-Rakah branch opened in Khobar in late 2024.</p></div>
+      <div class="card stat"><p class="big red">1st</p><p>They present themselves as the first to serve burgers on pretzel buns in the Kingdom.</p></div>
+      <div class="card stat"><p class="big">2</p><p>Branches in Khobar: Al-Rakah and the Golden Belt (Grand House).</p></div>
+      <div class="card stat"><p class="big">20</p><p>Branches announced in the expansion plan for Egypt and Qatar.</p></div>
+    </div>
+    <div class="grid g2" style="margin-top:18px">
+      <div class="card"><p class="lbl">The menu</p><p class="menu">NBB · NB Big · DBL DBL · Philly Steak · flavoured Chicken Pops · ice cream sundae</p></div>
+      <div class="card"><p class="lbl">The experience</p><p>They sell the bun on its own, an app for ordering and pickup, a daily Mystery Box game, and a souvenir photo for every customer.</p></div>
+    </div>
+
+    <h2 class="h2" style="margin-top:88px">Brand personality</h2>
+    <p class="lead">In its app, Nice Bun describes itself in a single line that sums up its whole tone.</p>
+    <div class="grid mt" style="grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)">
+      <div class="grid" style="gap:14px">
+        <div class="card"><h3>Friendly and approachable</h3><p>A cheerful team that welcomes customers, and a souvenir photo they leave with.</p></div>
+        <div class="card"><h3>Playful, never too serious</h3><p>Daily games, seasonal flavours, and a light social tone.</p></div>
+        <div class="card"><h3>Proud of its product</h3><p>The pretzel bun is the signature, so much so that they sell it on its own.</p></div>
+      </div>
+      <div class="card dk" style="display:flex;flex-direction:column;justify-content:center;padding:40px">
+        <p class="lbl">Brand slogan</p>
+        <p style="font-family:Inter,sans-serif;font-weight:800;font-size:clamp(36px,4.6vw,58px);line-height:1.08;color:var(--bg)">Never Perfect,<br>Always Nice</p>
+        <p style="margin-top:14px">Not perfect… but always “nice.”</p>
+      </div>
+    </div>
+
+    <h2 class="h2" style="margin-top:88px">What does this mean for the video?</h2>
+    <p class="lead">Three rules we follow, whichever direction we choose.</p>
+    <div class="grid g3 mt">
+      <div class="card rule"><p class="big">01</p><h3>The bun is the hero</h3><p>The pretzel bun is what sets Nice Bun apart, so it must appear in every idea as a visual signature.</p></div>
+      <div class="card rule"><p class="big">02</p><h3>We laugh at ourselves</h3><p>“Never Perfect” lets us take a humble, playful tone instead of a typical celebration video.</p></div>
+      <div class="card rule"><p class="big">03</p><h3>People before product</h3><p>The cheerful team and the customers are the heroes of the video, not just the burger on the table.</p></div>
+    </div>
+    <p class="signoff">Every video ends with the same sign-off: Sana Helwa — Happy New Year to you all.</p>
+  </div>
+</section>
+
+<section class="dark divider" id="en-directions">
+  <p class="ghost">2027</p>
+  <div class="wrap">
+    <p class="n">6</p>
+    <h2>Directions for the video</h2>
+    <p class="lead">Six different ways to say goodbye to 2026 and welcome 2027.</p>
+  </div>
+</section>
+
+<section class="dir" id="en-d1">
+  <div class="wrap">
+    <div class="dhead">
+      <p class="n">01</p>
+      <div class="t">
+        <span class="pill">Year recap</span>
+        <h2>What did we do in 2026?</h2>
+        <div class="facts"><span><b>Length:</b> 30–45 seconds</span><span><b>Treatment:</b> fast montage cut to the beat</span><span><b>Location:</b> branches + the year’s archive</span></div>
+      </div>
+    </div>
+    <div class="dbody">
+      <div>
+        <p class="kicker">The idea</p>
+        <p class="idea">One question opens the video: “What did we do in 2026?” Then a fast montage on the beat, every shot an achievement with a number on screen: branches, new menu items, the app, and the customers. The year is told with energy, like a social reel, not an annual report.</p>
+        <div class="sp"></div>
+        <p class="kicker">Why it suits Nice Bun</p>
+        <p class="why">It lets the brand take pride in its year without pretension and turns numbers into a story. It could become an annual tradition every December.</p>
+      </div>
+      <div class="hook">
+        <p class="lbl">Hook (0–3 s)</p>
+        <p class="q">“What did we do in 2026?”</p>
+        <p class="s">A staff member holds a pretzel bun up to the camera and asks.</p>
+        <div class="gap"></div>
+        <p class="lbl">Ending</p>
+        <p class="fin">“And 2027? You haven’t seen anything yet.”</p>
+        <p class="q" style="font-size:22px">Sana Helwa</p>
+      </div>
+    </div>
+    <p class="kicker" style="margin-top:44px">Draft video structure — figures in brackets to come from the client</p>
+    <div class="tw" style="margin-top:8px"><table class="sb-tbl">
+      <tr><th>Time</th><th>Visuals</th><th>Audio / voiceover</th><th>On screen</th></tr>
+      <tr><td class="k">0–3 s</td><td>Kitchen shot: someone holds a pretzel bun up to the camera</td><td>“What did we do in 2026?”</td><td class="os">What did we do in 2026?</td></tr>
+      <tr><td class="k">3–15 s</td><td>Quick cuts: the branch, the new menu, the app, the queues</td><td>Voiceover counts off fast, on the beat</td><td class="os">Achievement + number on each shot [to fill in]</td></tr>
+      <tr><td class="k">15–25 s</td><td>Customers receive their souvenir photos and laugh</td><td>“And the sweetest part of it all… you.”</td><td class="os">[Number] customers in 2026</td></tr>
+      <tr><td class="k">25–30 s</td><td>The whole team in front of the branch, waving to the camera</td><td>“And 2027? You haven’t seen anything yet.”</td><td class="os">2027 — Sana Helwa</td></tr>
+    </table></div>
+    <div class="cap"><p><b>Caption:</b>What did we do in 2026? A lot… but the sweetest part was you. Let’s take on 2027 together.</p><span class="al">Always Nice</span></div>
+  </div>
+</section>
+
+<section class="dir" id="en-d2">
+  <div class="wrap">
+    <div class="dhead">
+      <p class="n">02</p>
+      <div class="t">
+        <span class="pill">Surprise</span>
+        <h2>Sana Helwa Ya Jamil</h2>
+        <div class="facts"><span><b>Length:</b> 25–35 seconds</span><span><b>Treatment:</b> a situation with a twist</span><span><b>Location:</b> inside the branch during service</span></div>
+      </div>
+    </div>
+    <div class="dbody">
+      <div>
+        <p class="kicker">The idea</p>
+        <p class="idea">A staff member comes out of the kitchen carrying a cake with lit candles, and the team gathers to sing “Sana Helwa Ya Jamil” (the Arabic happy-birthday song) at full volume. Customers turn around looking for the birthday person… then the voiceover cuts in: “This isn’t anyone’s birthday.” The cake turns, and we see the candles: 2027.</p>
+        <div class="sp"></div>
+        <p class="kicker">Why it suits Nice Bun</p>
+        <p class="why">It takes a moment everyone knows and flips it, and it puts the cheerful team customers praise front and centre. The touch: the cake itself is a tower of pretzel buns.</p>
+      </div>
+      <div class="hook">
+        <p class="lbl">Hook (0–3 s)</p>
+        <p class="q">The team singing from the very first second</p>
+        <p class="s">The ear catches the song before the eye does, and viewers keep watching to find out whose birthday it is.</p>
+        <div class="gap"></div>
+        <p class="lbl">Ending</p>
+        <p class="fin">“This isn’t anyone’s birthday… it’s a new year, and it deserves a celebration with you.”</p>
+      </div>
+    </div>
+    <p class="kicker" style="margin-top:44px">Draft video structure — one shoot day inside the branch</p>
+    <div class="tw" style="margin-top:8px"><table class="sb-tbl">
+      <tr><th>Time</th><th>Visuals</th><th>Audio / voiceover</th><th>On screen</th></tr>
+      <tr><td class="k">0–3 s</td><td>The kitchen door opens; a staff member walks out with a cake, candles lit</td><td>The team starts singing</td><td class="os">—</td></tr>
+      <tr><td class="k">3–10 s</td><td>The team gathers around the cake as customers turn to look</td><td>“Sana Helwa Ya Jamil,” sung with gusto</td><td class="os">—</td></tr>
+      <tr><td class="k">10–14 s</td><td>A puzzled customer looks at the person next to them; the camera hunts for the birthday person</td><td>Light laughter</td><td class="os">Whose birthday?</td></tr>
+      <tr><td class="k">14–20 s</td><td>Freeze frame on the cake</td><td>Voiceover: “This isn’t anyone’s birthday…”</td><td class="os">Not anyone’s birthday</td></tr>
+      <tr><td class="k">20–28 s</td><td>The cake turns: a tower of pretzel buns with 2027 candles</td><td>“It’s a new year, and it deserves a celebration with you.”</td><td class="os">Welcome, 2027</td></tr>
+    </table></div>
+    <div class="cap"><p><b>Caption:</b>Not anyone’s birthday… but 2027 deserves a cake. Happy New Year.</p><span class="al">Always Nice</span></div>
+  </div>
+</section>
+
+<section class="dir" id="en-d3">
+  <div class="wrap">
+    <div class="dhead">
+      <p class="n">03</p>
+      <div class="t">
+        <span class="pill">Playful confession</span>
+        <h2>We failed…</h2>
+        <div class="facts"><span><b>Length:</b> 30–40 seconds</span><span><b>Treatment:</b> a mock press conference</span><span><b>Location:</b> black backdrop + the kitchen</span></div>
+      </div>
+    </div>
+    <div class="dbody">
+      <div>
+        <p class="kicker">The idea</p>
+        <p class="idea">In a deadly serious “official statement,” the voiceover confesses: “Our plans were big… and we failed.” Comedy flashback: the chef lays gold leaf on a burger and the team takes it away. Then a one-second-per-item “list of failures,” where every failure is really a strength.</p>
+        <div class="sp"></div>
+        <p class="kicker">Why it suits Nice Bun</p>
+        <p class="why">A direct translation of Never Perfect, Always Nice. Laughing at yourself builds trust and sets the brand apart from all the look-alike “our achievements” videos at year end.</p>
+      </div>
+      <div class="hook">
+        <p class="lbl">Hook (0–4 s)</p>
+        <p class="q">“We have an official confession about 2026…”</p>
+        <div class="gap"></div>
+        <p class="lbl">Ending</p>
+        <p class="fin">“We may not be perfect… but we’re always Nice.”</p>
+        <p class="note"><b>Note:</b> we’ll make sure the pricing message matches Nice Bun’s actual prices before sign-off.</p>
+      </div>
+    </div>
+    <p class="kicker" style="margin-top:44px">Draft video structure — the “failure” items to be adjusted with the client</p>
+    <div class="tw" style="margin-top:8px"><table class="sb-tbl">
+      <tr><th>Time</th><th>Visuals</th><th>Audio / voiceover</th><th>On screen</th></tr>
+      <tr><td class="k">0–4 s</td><td>Shot of an official statement or announcement</td><td>“We have an official confession about 2026…”</td><td class="os">Official confession</td></tr>
+      <tr><td class="k">4–12 s</td><td>Flashback: the chef lays gold leaf on a burger, and the team takes it away</td><td>“We failed to make the most expensive burger in the Eastern Province.”</td><td class="os">Goal: most expensive burger</td></tr>
+      <tr><td class="k">12–16 s</td><td>The voice sighs, deadpan</td><td>“But we did manage to make the tastiest burger in it…”</td><td class="os">We failed.</td></tr>
+      <tr><td class="k">16–26 s</td><td>Quick one-second cuts of the “failures”</td><td>“And we failed to keep anyone waiting… because now we have an app to order from…”</td><td class="os">2026 failure list</td></tr>
+      <tr><td class="k">26–32 s</td><td>The team laughs behind the spokesperson</td><td>“We may not be perfect… but we’re always Nice. Sana Helwa, everyone.”</td><td class="os">Never Perfect, Always Nice</td></tr>
+    </table></div>
+    <div class="cap"><p><b>Caption:</b>We failed to do what they said we would, because we made something better than expected.</p><span class="al">Always Nice</span></div>
+  </div>
+</section>
+
+<section class="dir" id="en-d4">
+  <div class="wrap">
+    <div class="dhead">
+      <p class="n">04</p>
+      <div class="t">
+        <span class="pill">Prank</span>
+        <h2>Closing a branch in 2027</h2>
+        <div class="facts"><span><b>Length:</b> 30–40 seconds</span><span><b>Treatment:</b> an official closure announcement… with a twist</span><span><b>Location:</b> inside and outside the shop, and the kitchen</span></div>
+      </div>
+    </div>
+    <div class="dbody">
+      <div>
+        <p class="kicker">The idea</p>
+        <p class="idea">In a serious tone, we announce that a Nice Bun branch is closing, starting with shots of the staff switching off the lights, tidying up and getting ready to leave. At the end we reveal the closure isn’t because of any problem: we’re closing up so the team can get ready to celebrate the New Year.</p>
+        <div class="sp"></div>
+        <p class="kicker">Why it suits Nice Bun</p>
+        <p class="why">The idea plays on humour and broken expectations, which fits Nice Bun’s playful, spontaneous personality. Announcing small news in an over-the-top official way creates surprise and grabs attention, and lets the brand talk to its followers in a light, close way.</p>
+      </div>
+      <div class="hook">
+        <p class="lbl">Hook (0–4 s)</p>
+        <p class="q">“We’re closing a branch in 2027…”</p>
+        <div class="gap"></div>
+        <p class="lbl">Ending</p>
+        <p class="fin">“See you in the New Year!”</p>
+      </div>
+    </div>
+    <p class="kicker" style="margin-top:44px">Draft video structure — the closure announcement</p>
+    <div class="tw" style="margin-top:8px"><table class="sb-tbl">
+      <tr><th>Time</th><th>Visuals</th><th>Audio / voiceover</th><th>On screen</th></tr>
+      <tr><td class="k">0–4 s</td><td>Exterior shot of the shop as an official announcement appears</td><td>“We have an important announcement…”</td><td class="os">Official announcement</td></tr>
+      <tr><td class="k">4–12 s</td><td>Staff start switching off the lights and tidying the shop</td><td>“We’re announcing the closure of a Nice Bun branch…”</td><td class="os">Goal: close the branch</td></tr>
+      <tr><td class="k">12–16 s</td><td>The kitchen winds down and the equipment is switched off</td><td>“In preparation for…”</td><td class="os">Sorry for the inconvenience</td></tr>
+      <tr><td class="k">16–26 s</td><td>Staff drop their tasks and start setting up for a party, with fun shots</td><td>“Because we’ve got something more important… we need to get ready for 2027!”</td><td class="os">—</td></tr>
+      <tr><td class="k">26–32 s</td><td>Group shot of the team celebrating, with the Nice Bun logo</td><td>“See you in the New Year!”</td><td class="os">Happy New Year</td></tr>
+    </table></div>
+    <div class="cap"><p><b>Caption:</b>We’re not closing… we’re getting ready for the New Year.</p><span class="al">Always Nice</span></div>
+  </div>
+</section>
+
+<section class="dir" id="en-d5">
+  <div class="wrap">
+    <div class="dhead">
+      <p class="n">05</p>
+      <div class="t">
+        <span class="pill">Award</span>
+        <h2>Best Burger in Khobar 2027</h2>
+        <div class="facts"><span><b>Length:</b> 30–40 seconds</span><span><b>Treatment:</b> an official announcement that Nice Bun has won the award</span><span><b>Location:</b> inside and outside the shop, and the kitchen</span></div>
+      </div>
+    </div>
+    <div class="dbody">
+      <div>
+        <p class="kicker">The idea</p>
+        <p class="idea">In the style of an official awards show, we announce the Best Burger in Khobar 2027 award, with cinematic shots of the shop, the burger and the team getting ready. Then we reveal that Nice Bun nominated itself and confidently handed itself the award, with a custom trophy reading “Best Burger in Khobar.”</p>
+        <div class="sp"></div>
+        <p class="kicker">Why it suits Nice Bun</p>
+        <p class="why">It reflects the brand’s confident, playful personality, with self-confidence played for laughs. Instead of waiting for someone to praise it, Nice Bun crowns itself the best! That makes entertaining, shareable content and ties the brand’s name to the idea of Khobar’s best burger.</p>
+      </div>
+      <div class="hook">
+        <p class="lbl">Hook (0–4 s)</p>
+        <p class="q">“Every year, an award goes to the best burger…”</p>
+        <p class="s">A cinematic shot of the trophy with awards-show music.</p>
+        <div class="gap"></div>
+        <p class="lbl">Ending</p>
+        <p class="fin">“We don’t like to brag… but we deserve it!”</p>
+      </div>
+    </div>
+    <p class="kicker" style="margin-top:44px">Draft video structure — announcing Khobar’s best burger</p>
+    <div class="tw" style="margin-top:8px"><table class="sb-tbl">
+      <tr><th>Time</th><th>Visuals</th><th>Audio / voiceover</th><th>On screen</th></tr>
+      <tr><td class="k">0–4 s</td><td>Cinematic shot of the trophy with awards-show music</td><td>“Every year, an award goes to the best burger…”</td><td class="os">Best Burger in Khobar 2027</td></tr>
+      <tr><td class="k">4–12 s</td><td>Close-ups of the burger being made: grilling the patty and building the sandwich</td><td>“And after careful research and evaluation…”</td><td class="os">—</td></tr>
+      <tr><td class="k">12–16 s</td><td>The team waits for the result, deadly serious</td><td>“The winner of Best Burger in Khobar is…”</td><td class="os">The winner of Best Burger in Khobar is…</td></tr>
+      <tr><td class="k">16–26 s</td><td>The Nice Bun logo appears and a staff member proudly receives the trophy</td><td>“Who else?”</td><td class="os">🏆 Nice Bun</td></tr>
+      <tr><td class="k">26–32 s</td><td>The burger next to the trophy, with the team celebrating</td><td>“We don’t like to brag… but we deserve it!”</td><td class="os">Best Burger in Khobar 2027</td></tr>
+    </table></div>
+    <div class="cap"><p><b>Caption:</b>We didn’t wait for the award to find us… we went and took it ourselves 🏆</p><span class="al">Always Nice</span></div>
+  </div>
+</section>
+
+<section class="dir" id="en-d6">
+  <div class="wrap">
+    <div class="dhead">
+      <p class="n">06</p>
+      <div class="t">
+        <span class="pill">Failed resolutions</span>
+        <h2>Failed New Year’s resolutions</h2>
+        <div class="facts"><span><b>Length:</b> 30–40 seconds</span><span><b>Treatment:</b> a comedy video in the style of a New Year goals review</span><span><b>Location:</b> inside the shop, at a table with a notebook and pen</span></div>
+      </div>
+    </div>
+    <div class="dbody">
+      <div>
+        <p class="kicker">The idea</p>
+        <p class="idea">Someone opens their notebook of goals from past years and flips through it. Every year they wrote the same goal: “Get healthy and quit burgers.” But each page cuts to shots of them eating Nice Bun, until they reach 2027’s goals and realise they never kept it, because they love the burger too much.</p>
+        <div class="sp"></div>
+        <p class="kicker">Why it suits Nice Bun</p>
+        <p class="why">It’s built on an everyday, relatable moment, especially at the start of the year when healthy-eating resolutions and diets are everywhere. It shows Nice Bun, playfully and indirectly, as the reason those resolutions fail, and creates an emotional connection through jokes about loving burgers and how hard they are to resist.</p>
+      </div>
+      <div class="hook">
+        <p class="lbl">Hook (0–4 s)</p>
+        <p class="q">“Every year I say this year will be different…”</p>
+        <p class="s">Someone sits at a table and opens their old goals notebook.</p>
+        <div class="gap"></div>
+        <p class="lbl">Ending</p>
+        <p class="fin">“Maybe this year… we just don’t set any goals.”</p>
+      </div>
+    </div>
+    <p class="kicker" style="margin-top:44px">Draft video structure — failed New Year’s resolutions</p>
+    <div class="tw" style="margin-top:8px"><table class="sb-tbl">
+      <tr><th>Time</th><th>Visuals</th><th>Audio / voiceover</th><th>On screen</th></tr>
+      <tr><td class="k">0–4 s</td><td>Someone sits at a table and opens their old goals notebook</td><td>“Every year I say this year will be different…”</td><td class="os">New Year, New Me</td></tr>
+      <tr><td class="k">4–12 s</td><td>They flip through past years; every page has the same goal</td><td>“2024, quit burgers… 2025, quit burgers… 2026, quit burgers…”</td><td class="os">—</td></tr>
+      <tr><td class="k">12–16 s</td><td>A shot of them eating a Nice Bun burger, staring at the notebook</td><td>“But there’s just one problem…”</td><td class="os">—</td></tr>
+      <tr><td class="k">16–26 s</td><td>Quick montage of them eating burgers in different situations, intercut with notebook pages</td><td>“Every time I decide to commit, I end up back in the same place!”</td><td class="os">—</td></tr>
+      <tr><td class="k">26–32 s</td><td>Final shot: they write a 2027 goal, then put down the pen and pick up the burger</td><td>“Maybe this year… we just don’t set any goals.”</td><td class="os">2027: Eat More Nice Bun</td></tr>
+    </table></div>
+    <div class="cap"><p><b>Caption:</b>New goals every year, but the love for Nice Bun never changes!</p><span class="al">Always Nice</span></div>
+  </div>
+</section>
+
+<section class="block" id="en-compare">
+  <div class="wrap">
+    <p class="kicker">Comparison</p>
+    <h2 class="h2">Quick comparison of the directions</h2>
+    <p class="lead">To make the choice easier: what each direction delivers, and what it needs.</p>
+    <div class="tw" style="margin-top:32px"><table class="cmp">
+      <tr><th>Criterion</th><th>01 — What did we do in 2026?</th><th>02 — Sana Helwa Ya Jamil</th><th>03 — We failed…</th><th>04 — Closing a branch</th><th>05 — Best burger award</th><th>06 — Failed resolutions</th></tr>
+      <tr><td>Feeling</td><td>Pride and energy</td><td>Warmth and laughter</td><td>Clever, self-aware humour</td><td>Surprise and suspense</td><td>Confidence and humour</td><td>Comedy and realism</td></tr>
+      <tr><td>Shareability</td><td><span class="lv">Medium:</span> appeals to current followers</td><td><span class="lv h">High:</span> a moment everyone knows</td><td><span class="lv h">High:</span> sparks discussion and comments</td><td><span class="lv h">High:</span> a shocking announcement grabs attention</td><td><span class="lv h">High:</span> sparks curiosity and debate</td><td><span class="lv h">High:</span> relatable with New Year resolutions</td></tr>
+      <tr><td>Boldness</td><td>Low</td><td>Medium</td><td class="lv h">High</td><td class="lv h">High</td><td class="lv h">High</td><td>Medium</td></tr>
+      <tr><td>Production</td><td><span class="lv">Medium:</span> shoot + archive footage</td><td><span class="lv">Simple:</span> one day in the branch</td><td><span class="lv">Medium:</span> staged scenes + set dressing</td><td><span class="lv">Simple:</span> shoot in the branch + closing set-up</td><td><span class="lv">Medium:</span> staged scenes + trophy</td><td><span class="lv">Simple:</span> goals notebook + staged scenes</td></tr>
+      <tr><td>Needs from client</td><td>Confirmed list of 2026 achievements and figures</td><td>The team, and a branch during service</td><td>Sign-off on the playful tone and the prices</td><td>Team and shop prep, and a shoot time</td><td>A trophy, and sign-off on the brand nominating itself</td><td>A notebook, burgers and an actor</td></tr>
+      <tr><td>“The bun is the hero”</td><td>The bun opens the video</td><td>The cake is a tower of buns</td><td>“We failed……”</td><td>Closing the branch</td><td>Best burger in Khobar</td><td>The bun ruins the goals</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section class="block" id="en-next">
+  <div class="wrap">
+    <p class="kicker">Next steps</p>
+    <h2 class="h2">Next steps</h2>
+    <p class="lead">11 days left until 2027, so we need to move fast once a direction is chosen.</p>
+    <div class="steps">
+      <div class="step first"><p class="n">1</p><h3>Choose a direction</h3><p>The client picks one of the six.</p><span class="d">20 December</span></div>
+      <div class="step"><p class="n">2</p><h3>Confirm the details</h3><p>2026 achievements, branches, prices, and any sensitive items.</p></div>
+      <div class="step"><p class="n">3</p><h3>Script and storyboard</h3><p>Final version for sign-off.</p><span class="d">20 December</span></div>
+      <div class="step"><p class="n">4</p><h3>Shoot</h3><p>Shoot day at the selected branch.</p><span class="d">21 December</span></div>
+      <div class="step"><p class="n">5</p><h3>Release</h3><p>Release night.</p><span class="d">Night of 25 December</span></div>
+    </div>
+    <div class="grid g2" style="margin-top:44px">
+      <div class="card dk" style="padding:32px"><p class="lbl">What we need from you now</p><p style="font-size:22px;font-weight:700;color:var(--bg)">Your choice of direction, plus any notes on it</p></div>
+      <div class="card" style="padding:32px"><p class="lbl">Then we’ll prepare</p><p style="font-size:22px;font-weight:700;color:var(--ink)">A detailed script, storyboard, cast and location</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark end">
+  <div class="wrap">
+    <img src="img/nicebun.png" alt="" style="width:200px;filter:brightness(0) invert(.94);margin-bottom:30px">
+    <h2>Thank you</h2>
+    <p>Happy New Year — Always Nice</p>
+    <div class="actions">
+      <a class="btn" href="NiceBun2027.pdf" download>Download the PDF</a>
+      <a class="btn ghost" href="#en-brief">Back to the start</a>
+    </div>
+    <small>Athar Mahali | December 2026 | Nice Bun</small>
+  </div>
+</section>
+
+</main>
+<script>
+(function(){
+  var html=document.documentElement, btn=document.getElementById('langBtn');
+  var titles={ar:'نايس بن — فيديو السنة الجديدة 2027 | أثر محلي',en:'Nice Bun — New Year Video 2027 | Athar Mahali'};
+  function set(l,push){
+    html.lang=l; html.dir=(l==='ar')?'rtl':'ltr'; document.title=titles[l];
+    if(push){var u=new URL(location.href); if(l==='en'){u.searchParams.set('lang','en')}else{u.searchParams.delete('lang')} u.hash=''; history.replaceState(null,'',u)}
+    try{localStorage.setItem('nb-lang',l)}catch(e){}
+  }
+  var q=new URLSearchParams(location.search).get('lang'), saved=null;
+  try{saved=localStorage.getItem('nb-lang')}catch(e){}
+  set(q==='en'||q==='ar'?q:(saved||'ar'),false);
+  btn.addEventListener('click',function(){set(html.lang==='ar'?'en':'ar',true);window.scrollTo({top:0})});
+})();
+</script>
 </body>
 </html>

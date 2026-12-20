@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نايس بن — فيديو السنة الجديدة 2027 | أثر محلي</title>
-<meta name="description" content="سنة حلوة — ست توجهات إبداعية لفيديو السنة الجديدة 2027 لنايس بن. إعداد وتقديم: أثر محلي.">
+<title>نايس بن — فيديو السنة الجديدة 2027 | أثر محلي × كبه ميديا</title>
+<meta name="description" content="سنة حلوة — ست توجهات إبداعية لفيديو السنة الجديدة 2027 لنايس بن. إعداد وتقديم: أثر محلي بالتعاون مع كبه ميديا.">
 <meta property="og:title" content="Nice Bun — New Year Video 2027">
 <meta property="og:description" content="سنة حلوة — ست توجهات إبداعية لفيديو السنة الجديدة">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,6 +79,8 @@ section.dark{background:var(--ink);color:var(--bg);border-top:0}
 .card p{color:var(--soft)}
 .card.dk p{color:#D9D6D0}
 .mt{margin-top:40px}
+.split-goal{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+.split-brand{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
 
 /* section divider */
 .divider{padding:110px 0;position:relative;overflow:hidden}
@@ -168,13 +170,35 @@ td.os{color:var(--red);font-weight:700}
 .end .btn.ghost{background:transparent;color:var(--bg);border-color:var(--bg)}
 .end small{display:block;margin-top:60px;color:#8E8A84;font-size:14px}
 
+
+/* Kebbe Media */
+.hero .meta .logos{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero .meta .logos img{height:44px;width:auto}
+.hero .meta .logos .kbl{height:30px}
+.kb{margin-top:64px;padding-top:40px;border-top:1px solid #3a3733;display:flex;flex-direction:column;align-items:center;gap:10px}
+.kb img{height:42px;width:auto}
+.kb-tag{font:600 12px/1 "Inter",sans-serif;letter-spacing:.14em;color:#A9A59E}
+.kb-prep{font-size:16px;color:#D9D6D0;margin-top:6px}
+.kb-prep b{color:#E2A93A}
+.kb-co{font:500 13px/1 "Inter",sans-serif;color:#8E8A84;letter-spacing:.04em}
+.kb-ct{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;font-size:15.5px;color:#E8E5DF;margin-top:4px}
+.kb-ct a{text-decoration:none}.kb-ct a:hover{color:#E2A93A}
+.kb-ct b{color:#E2A93A;font-weight:600}
+.kb-wa-t{margin-top:18px;font-weight:600;color:#F1EFEA}
+.kb-wa{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.kb-wa a{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:11px 18px;border-radius:999px}
+.kb-wa a:hover{filter:brightness(1.06)}
+.kb-wa svg{width:18px;height:18px;fill:currentColor}
 @media (max-width:900px){
+  .split-brand{grid-template-columns:1fr}
   .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .dbody{grid-template-columns:1fr}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .top .btn{display:none}
 }
 @media (max-width:600px){
+  .split-goal,.split-brand{grid-template-columns:1fr}
+  .card.dk[style*="padding:40px"]{padding:28px!important}
   body{font-size:16px}
   .g2,.g3,.g4{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
@@ -182,6 +206,12 @@ td.os{color:var(--red);font-weight:700}
   .dhead .n{font-size:76px}
   .hero{min-height:auto}
   .hero .meta img{height:34px}
+  .hero .meta .logos .kbl{height:22px}
+  .hero .meta .logos{gap:12px}
+  .hero .meta{flex-direction:column;gap:14px}
+  html[dir=rtl] .hero .meta .tag{text-align:right}
+  html[dir=ltr] .hero .meta .tag{text-align:left}
+  .kb-wa a{width:100%;justify-content:center}
   .cap{flex-direction:column;align-items:flex-start}
   .top img{height:24px}
 }
@@ -219,13 +249,13 @@ td.os{color:var(--red);font-weight:700}
 <section class="hero">
   <div class="wrap" style="display:flex;flex-direction:column;flex:1;width:100%">
     <div class="meta">
-      <img src="img/agency.png" alt="أثر محلي">
+      <div class="logos"><img src="img/kebbe-media.png" alt="Kebbe Media" class="kbl"><img src="img/agency.png" alt="أثر محلي"></div>
       <p class="tag"><b>NICE BUN</b>New Year Video | 2026 — 2027</p>
     </div>
     <img class="logo" src="img/nicebun.png" alt="Nice Bun">
     <h1>فيديو السنة الجديدة 2027</h1>
     <p class="sub">سنة حلوة — ست توجهات إبداعية للفيديو<small>Creative Directions for Nice Bun · Happy New Year</small></p>
-    <p class="by">إعداد وتقديم: أثر محلي</p>
+    <p class="by">إعداد وتقديم: أثر محلي بالتعاون مع كبه ميديا</p>
     <div class="actions">
       <a class="btn" href="#brief">ابدأ العرض</a>
       <a class="btn ghost" href="NiceBun2027.pdf" download>تحميل نسخة PDF</a>
@@ -239,7 +269,7 @@ td.os{color:var(--red);font-weight:700}
   <div class="wrap">
     <p class="kicker">البريف</p>
     <h2 class="h2">عن البريف</h2>
-    <div class="grid mt" style="grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)">
+    <div class="grid mt split-goal">
       <div>
         <p class="kicker">الهدف</p>
         <p style="font-size:22px;font-weight:600;line-height:1.6">فيديو بمناسبة دخول 2027 يودّع 2026 ويحتفل مع جمهور نايس بن بنفس روح البراند: قريب، خفيف، وما ياخذ نفسه بجدية زيادة.</p>
@@ -288,7 +318,7 @@ td.os{color:var(--red);font-weight:700}
 
     <h2 class="h2" style="margin-top:88px">شخصية البراند</h2>
     <p class="lead">في تطبيقه، يوصف نايس بن نفسه بجملة وحدة تختصر النبرة كلها.</p>
-    <div class="grid mt" style="grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)">
+    <div class="grid mt split-brand">
       <div class="grid" style="gap:14px">
         <div class="card"><h3>ودود وقريب</h3><p>فريق بشوش يرحب بالزبون، وصورة تذكارية تطلع معه.</p></div>
         <div class="card"><h3>مرح وما ياخذ نفسه بجدية</h3><p>ألعاب يومية، نكهات موسمية، ونبرة سوشل خفيفة.</p></div>
@@ -615,7 +645,23 @@ td.os{color:var(--red);font-weight:700}
       <a class="btn" href="NiceBun2027.pdf" download>تحميل نسخة PDF</a>
       <a class="btn ghost" href="#brief">ارجع للبداية</a>
     </div>
-    <small>أثر محلي | ديسمبر 2026 | Nice Bun</small>
+    <div class="kb">
+      <img src="img/kebbe-media.png" alt="Kebbe Media">
+      <span class="kb-tag">MARKETING AGENCY BOUTIQUE</span>
+      <span class="kb-prep">أثر محلي بالتعاون مع <b>كبه ميديا</b></span>
+      <span class="kb-co" dir="ltr">Kebbe Media W.L.L.</span>
+      <div class="kb-ct">
+        <a href="tel:+97338240025"><b>البحرين</b> <span dir="ltr">+973 38240025</span></a>
+        <a href="tel:+966538806383"><b>الخبر</b> <span dir="ltr">+966 538806383</span></a>
+        <a href="mailto:info@kebbemedia.com" dir="ltr">info@kebbemedia.com</a>
+      </div>
+      <span class="kb-wa-t">تواصل معنا عبر واتساب</span>
+      <div class="kb-wa">
+        <a href="https://wa.me/966538806383?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20Kebbe%20Media%D8%8C%20%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%B9%D8%B1%D8%B6%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%84%D9%86%D8%A7%D9%8A%D8%B3%20%D8%A8%D9%86." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>السعودية <span dir="ltr">+966 53 880 6383</span></a>
+        <a href="https://wa.me/97338440036?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20Kebbe%20Media%D8%8C%20%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%B9%D8%B1%D8%B6%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%84%D9%86%D8%A7%D9%8A%D8%B3%20%D8%A8%D9%86." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>البحرين <span dir="ltr">+973 3844 0036</span></a>
+      </div>
+    </div>
+    <small>أثر محلي بالتعاون مع كبه ميديا | ديسمبر 2026 | Nice Bun</small>
   </div>
 </section>
 
@@ -625,13 +671,13 @@ td.os{color:var(--red);font-weight:700}
 <section class="hero">
   <div class="wrap" style="display:flex;flex-direction:column;flex:1;width:100%">
     <div class="meta">
-      <img src="img/agency.png" alt="Athar Mahali">
+      <div class="logos"><img src="img/kebbe-media.png" alt="Kebbe Media" class="kbl"><img src="img/agency.png" alt="Athar Mahali"></div>
       <p class="tag"><b>NICE BUN</b>New Year Video | 2026 — 2027</p>
     </div>
     <img class="logo" src="img/nicebun.png" alt="Nice Bun">
     <h1>New Year Video 2027</h1>
     <p class="sub">Sana Helwa (“a sweet year”) — six creative directions for the video<small>Creative Directions for Nice Bun · Happy New Year</small></p>
-    <p class="by">Prepared and presented by Athar Mahali</p>
+    <p class="by">Prepared and presented by Athar Mahali in collaboration with Kebbe Media</p>
     <div class="actions">
       <a class="btn" href="#en-brief">Start</a>
       <a class="btn ghost" href="NiceBun2027.pdf" download>Download the PDF</a>
@@ -644,7 +690,7 @@ td.os{color:var(--red);font-weight:700}
   <div class="wrap">
     <p class="kicker">The brief</p>
     <h2 class="h2">About the brief</h2>
-    <div class="grid mt" style="grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)">
+    <div class="grid mt split-goal">
       <div>
         <p class="kicker">Goal</p>
         <p style="font-size:22px;font-weight:600;line-height:1.5">A video to mark the start of 2027 that says goodbye to 2026 and celebrates with Nice Bun’s audience in the brand’s own spirit: friendly, light, and never too serious.</p>
@@ -693,7 +739,7 @@ td.os{color:var(--red);font-weight:700}
 
     <h2 class="h2" style="margin-top:88px">Brand personality</h2>
     <p class="lead">In its app, Nice Bun describes itself in a single line that sums up its whole tone.</p>
-    <div class="grid mt" style="grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)">
+    <div class="grid mt split-brand">
       <div class="grid" style="gap:14px">
         <div class="card"><h3>Friendly and approachable</h3><p>A cheerful team that welcomes customers, and a souvenir photo they leave with.</p></div>
         <div class="card"><h3>Playful, never too serious</h3><p>Daily games, seasonal flavours, and a light social tone.</p></div>
@@ -1010,7 +1056,23 @@ td.os{color:var(--red);font-weight:700}
       <a class="btn" href="NiceBun2027.pdf" download>Download the PDF</a>
       <a class="btn ghost" href="#en-brief">Back to the start</a>
     </div>
-    <small>Athar Mahali | December 2026 | Nice Bun</small>
+    <div class="kb">
+      <img src="img/kebbe-media.png" alt="Kebbe Media">
+      <span class="kb-tag">MARKETING AGENCY BOUTIQUE</span>
+      <span class="kb-prep">Athar Mahali in collaboration with <b>Kebbe Media</b></span>
+      <span class="kb-co" dir="ltr">Kebbe Media W.L.L.</span>
+      <div class="kb-ct">
+        <a href="tel:+97338240025"><b>Bahrain</b> <span dir="ltr">+973 38240025</span></a>
+        <a href="tel:+966538806383"><b>Khobar</b> <span dir="ltr">+966 538806383</span></a>
+        <a href="mailto:info@kebbemedia.com" dir="ltr">info@kebbemedia.com</a>
+      </div>
+      <span class="kb-wa-t">Message us on WhatsApp</span>
+      <div class="kb-wa">
+        <a href="https://wa.me/966538806383?text=Hi%20Kebbe%20Media%2C%20I%27m%20getting%20in%20touch%20about%20the%20Nice%20Bun%20New%20Year%20video%20presentation." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Saudi Arabia <span dir="ltr">+966 53 880 6383</span></a>
+        <a href="https://wa.me/97338440036?text=Hi%20Kebbe%20Media%2C%20I%27m%20getting%20in%20touch%20about%20the%20Nice%20Bun%20New%20Year%20video%20presentation." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Bahrain <span dir="ltr">+973 3844 0036</span></a>
+      </div>
+    </div>
+    <small>Athar Mahali in collaboration with Kebbe Media | December 2026 | Nice Bun</small>
   </div>
 </section>
 
@@ -1018,7 +1080,7 @@ td.os{color:var(--red);font-weight:700}
 <script>
 (function(){
   var html=document.documentElement, btn=document.getElementById('langBtn');
-  var titles={ar:'نايس بن — فيديو السنة الجديدة 2027 | أثر محلي',en:'Nice Bun — New Year Video 2027 | Athar Mahali'};
+  var titles={ar:'نايس بن — فيديو السنة الجديدة 2027 | أثر محلي × كبه ميديا',en:'Nice Bun — New Year Video 2027 | Athar Mahali × Kebbe Media'};
   function set(l,push){
     html.lang=l; html.dir=(l==='ar')?'rtl':'ltr'; document.title=titles[l];
     if(push){var u=new URL(location.href); if(l==='en'){u.searchParams.set('lang','en')}else{u.searchParams.delete('lang')} u.hash=''; history.replaceState(null,'',u)}

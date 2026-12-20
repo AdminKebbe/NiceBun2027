@@ -33,10 +33,11 @@ html[dir=ltr] .stat .big{text-align:left}
 /* top bar */
 .top{position:sticky;top:0;z-index:10;background:rgba(241,239,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:20px;height:60px}
-.top img{height:30px;width:auto}
+.top img{height:30px;width:auto;flex:none}
+.top .lang,.top .btn{flex:none}
 .top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
 .top nav::-webkit-scrollbar{display:none}
-.top nav a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:8px}
+.top nav a{flex:none;white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:8px}
 .top nav a:hover{background:var(--card);color:var(--ink)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:10px;white-space:nowrap}
 .btn:hover{background:var(--red)}
